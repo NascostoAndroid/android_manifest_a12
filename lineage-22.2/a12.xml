@@ -11,9 +11,9 @@
   <project name="android_device_samsung_a12"
            path="device/samsung/a12"
            remote="nascosto" revision="main" />
-  <project name="linux"
+  <project name="android_kernel_samsung_mt6765"
            path="kernel/samsung/mt6765"
-           remote="nascosto" revision="a12-tech-implementation" />
+           remote="nascosto" revision="lineage-22.2" />
 
   <project name="nhansp/android_device_samsung_mt6765-common"
            path="device/samsung/mt6765-common"
