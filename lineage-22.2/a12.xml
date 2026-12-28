@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  LineageOS 22.2 local manifest for Samsung Galaxy A12 SM-A125M (a12).
+  Proprietary A125M blobs are intentionally not included here; obtain them
+  locally with the device-tree extraction script.
+-->
+<manifest>
+  <remote name="nascosto" fetch="https://github.com/NascostoAndroid/" />
+  <remote name="a12-github" fetch="https://github.com/" />
+
+  <project name="android_device_samsung_a12"
+           path="device/samsung/a12"
+           remote="nascosto" revision="main" />
+  <project name="linux"
+           path="kernel/samsung/mt6765"
+           remote="nascosto" revision="a12-tech-implementation" />
+
+  <project name="nhansp/android_device_samsung_mt6765-common"
+           path="device/samsung/mt6765-common"
+           remote="a12-github"
+           revision="bfe48a4988ca03db9298854139ce71eed48f33d5" />
+  <project name="nhansp/proprietary_vendor_samsung_mt6765-common"
+           path="vendor/samsung/mt6765-common"
+           remote="a12-github"
+           revision="8bc93b2546de664559d1f933ee32659c2d44e384" />
+  <project name="nhansp/android_hardware_mediatek"
+           path="hardware/mediatek"
+           remote="a12-github"
+           revision="e476c7968d58cb35c7d0e9dd443607406bdc7be5" />
+  <project name="LineageOS/android_hardware_samsung"
+           path="hardware/samsung"
+           remote="a12-github"
+           revision="0365e8bd547af2644c6c06d903e212ce141587ca" />
+  <project name="LineageOS/android_device_mediatek_sepolicy_vndr"
+           path="device/mediatek/sepolicy_vndr"
+           remote="a12-github"
+           revision="f7495459328b2df377762875b6e3993fb9e2bea8" />
+</manifest>
